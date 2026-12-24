@@ -1,0 +1,8 @@
+﻿Mô hình,Số mẫu đúng,Số mẫu sai,Accuracy (%),Precision macro (%),Recall macro (%),F1 macro (%)
+LDA,30,0,100.0,100.0,100.0,100.0
+SVM,29,1,96.67,96.67,97.44,96.91
+Logistic Regression,29,1,96.67,97.62,96.3,96.8
+KNN,28,2,93.33,93.73,93.73,93.73
+Decision Tree,28,2,93.33,93.94,94.87,93.89
+Gaussian Naive Bayes,28,2,93.33,93.94,94.87,93.89
+MLPClassifier,28,2,93.33,95.56,92.59,93.45
